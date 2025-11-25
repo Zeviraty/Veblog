@@ -6,6 +6,7 @@ veblog
 *.so
 *.dylib
 *.dll
+tst*
 
 # Ignore binary output folders
 bin/
